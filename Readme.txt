@@ -1,0 +1,1 @@
+This is a Star Wars themed asteroid game where players shoot asteroids floating through space. Each asteroid has 3 lives, and every hit reduces its life by one until it breaks. The game keeps track of your score and the number of asteroids cracked, shown in the corner of the screen.
